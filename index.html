@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERRA — Dunyoning Eng Yaxshi Tur Firma</title>
+    <meta name="description"
+        content="Maxsus premium sayohatlar agentligi. Dubay, Maldiv, Yevropa va butun dunyo bo'ylab elit turizm. 24/7 shaxsiy sayohat menejeri.">
+    <meta property="og:title" content="TERRA — Premium Travel Agency">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#090b10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ─── NAV ─── -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="brand">TERRA</a>
+            <ul class="nav-links">
+                <li><a href="#destinations" class="nav-link">Yo'nalishlar</a></li>
+                <li><a href="#experiences" class="nav-link">Tajribalar</a></li>
+                <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+                <li><a href="#contact" class="nav-link">Aloqa</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-btn" id="themeToggle" aria-label="theme"><i data-lucide="sun"></i></button>
+                <a href="#contact" class="btn-reserve">Bepul maslahat</a>
+                <button class="hamburger" id="hamburger" aria-label="menu"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer">
+        <button class="drawer-close" id="drawerClose"><i data-lucide="x"></i></button>
+        <nav class="drawer-nav">
+            <a href="#destinations" class="drawer-link">Yo'nalishlar</a>
+            <a href="#experiences" class="drawer-link">Tajribalar</a>
+            <a href="#about" class="drawer-link">Biz haqimizda</a>
+            <a href="#contact" class="drawer-link">Aloqa</a>
+            <a href="#contact" class="btn-reserve" style="margin-top:1rem;">Bepul maslahat</a>
+        </nav>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1682685797507-d44d838b0ac7?w=1920&q=85" alt="Luxury travel"
+                class="hero-img" id="heroBg">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal" data-delay="0">— Premium Sayohat Agentligi</p>
+            <h1 class="hero-headline reveal" data-delay="100">
+                Dunyoni<br><em>Luksus bilan</em><br>kashf eting.
+            </h1>
+            <p class="hero-sub reveal" data-delay="200">Har bir tafsilot uchun javobgarmiz. Siz faqat rohatlaning.</p>
+            <div class="hero-cta reveal" data-delay="300">
+                <a href="#destinations" class="btn-gold">Yo'nalishlarni ko'rish</a>
+                <a href="#contact" class="btn-outline-white">Bepul maslahat</a>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator reveal" data-delay="500">
+            <div class="scroll-line"></div>
+            <span>Aylantiring</span>
+        </div>
+    </section>
+
+    <!-- ─── STATS BAR ─── -->
+    <div class="stats-bar">
+        <div class="stats-bar-inner">
+            <div class="stat-chip">
+                <span class="stat-num" data-count="18000">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Baxtli Sayohatchilar</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-chip">
+                <span class="stat-num" data-count="65">0</span><span class="stat-suffix"></span>
+                <span class="stat-label">Mamlakat</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-chip">
+                <span class="stat-num" data-count="12">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Yillik Tajriba</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-chip">
+                <span class="stat-num">4.9</span><span class="stat-suffix">★</span>
+                <span class="stat-label">O'rtacha Baho</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── DESTINATIONS ─── -->
+    <section class="section" id="destinations">
+        <div class="container">
+            <div class="section-top reveal">
+                <span class="tag">Top Yo'nalishlar</span>
+                <h2 class="section-title">Qayerga Bormoqchisiz?</h2>
+                <p class="section-sub">Har bir Sayohatimiz noyob va shaxsiylashtirilgan. Siz uchun mukammal manzilni
+                    birga topamiz.</p>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="filter-bar reveal">
+                <button class="pill active" data-filter="all">Barchasi</button>
+                <button class="pill" data-filter="budget">🌊 Hamyonbop</button>
+                <button class="pill" data-filter="premium">💎 Premium</button>
+                <button class="pill" data-filter="family">👨‍👩‍👧‍👦 Oilaviy</button>
+                <button class="pill" data-filter="honeymoon">❤️ Yoshlar</button>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="dest-grid stagger-reveal" id="destGrid">
+
+                <article class="dest-card" data-cat="budget family">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubay"
+                            loading="lazy">
+                        <div class="card-badge">🔥 Eng Ko'p</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 4.9</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> BAA, Dubay</span>
+                            <span><i data-lucide="clock"></i> 5 kun</span>
+                        </div>
+                        <h3>Ajoyib Dubay</h3>
+                        <p>Burj Khalifa, Desert Safari va Premium Mehmonxonalar</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$350 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-cat="premium honeymoon">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Maldiv"
+                            loading="lazy">
+                        <div class="card-badge">💎 Premium</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 5.0</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> Maldiv orollari</span>
+                            <span><i data-lucide="clock"></i> 7 kun</span>
+                        </div>
+                        <h3>Paradis Maldiv</h3>
+                        <p>Over-water Bungalow, Shaxsiy Beach, 5★ All-inclusive</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$1,499 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-cat="budget family">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80"
+                            alt="Istanbul" loading="lazy">
+                        <div class="card-badge">⭐ Popular</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 4.8</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> Turkiya</span>
+                            <span><i data-lucide="clock"></i> 7 kun</span>
+                        </div>
+                        <h3>Tarixiy Istanbul</h3>
+                        <p>Aya Sofiya, Grand Bazar, Bosphorus Kruizi</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$399 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-cat="premium honeymoon">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=80" alt="Bali"
+                            loading="lazy">
+                        <div class="card-badge">🌺 Trend</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 4.9</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> Bali, Indoneziya</span>
+                            <span><i data-lucide="clock"></i> 10 kun</span>
+                        </div>
+                        <h3>Sehrli Bali</h3>
+                        <p>Villa Pool, Ubud Ormon, Nusа Penida Safari</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$899 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-cat="family budget">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=600&q=80"
+                            alt="Antaliya" loading="lazy">
+                        <div class="card-badge">👨‍👩‍👧‍👦 Oila</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 4.7</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> Antaliya, TR</span>
+                            <span><i data-lucide="clock"></i> 9 kun</span>
+                        </div>
+                        <h3>Antaliya All-Inclusive</h3>
+                        <p>5★ Resort, Water Park, Bolalar Klubi</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$599 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-cat="premium">
+                    <div class="dest-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Phuket"
+                            loading="lazy">
+                        <div class="card-badge">💎 Exclusive</div>
+                        <div class="card-rating"><i data-lucide="star" class="star-icon"></i> 4.8</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i data-lucide="map-pin"></i> Phuket, Tailand</span>
+                            <span><i data-lucide="clock"></i> 8 kun</span>
+                        </div>
+                        <h3>Phuket Paradise</h3>
+                        <p>Shaxsiy Villyalar, Kerab treveling, Island Hopping</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">$1,099 <span>/ kishi</span></div>
+                            <button class="btn-sm">Batafsil</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── EXPERIENCES (masslider) ─── -->
+    <section class="exp-section" id="experiences">
+        <div class="exp-text reveal">
+            <span class="tag">Tajribalar</span>
+            <h2 class="section-title light">Xotirada qoladigan<br><em>daqiqalar yaratamiz</em></h2>
+            <p class="section-sub light">Faqat joy emas — marosim, his va hayot lazzati.</p>
+        </div>
+        <div class="exp-slider">
+            <div class="exp-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=900&q=80')">
+                <div class="exp-slide-overlay">
+                    <h3>Shaxsiy charter parvoz</h3>
+                    <p>Eksklyuziv charter yo'lovchilar uchun</p>
+                </div>
+            </div>
+            <div class="exp-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=900&q=80')">
+                <div class="exp-slide-overlay">
+                    <h3>5★ Mehmonxonalar</h3>
+                    <p>Dunyo bo'ylab elita mehmonxonalar hamkori</p>
+                </div>
+            </div>
+            <div class="exp-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80')">
+                <div class="exp-slide-overlay">
+                    <h3>Over-Water Villyalar</h3>
+                    <p>Ultraluksus suv usti villalari</p>
+                </div>
+            </div>
+            <div class="exp-slide"
+                style="background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900&q=80')">
+                <div class="exp-slide-overlay">
+                    <h3>Royal Suites</h3>
+                    <p>Qirollik darajasida xizmat va qabulxona</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── HOW IT WORKS ─── -->
+    <section class="section how-section" id="process">
+        <div class="container">
+            <div class="section-top reveal">
+                <span class="tag">Jarayon</span>
+                <h2 class="section-title">3 qadamda orzu sayohatingiz</h2>
+            </div>
+            <div class="how-grid stagger-reveal" data-stagger="3">
+                <div class="how-card">
+                    <div class="how-num">01</div>
+                    <h3>Bepul Maslahat</h3>
+                    <p>Shaxsiy sayohat menejeringiz siz bilan bog'lanib, orzularingizni tinglaydi va eng maqbul
+                        variantni tavsiya qiladi.</p>
+                </div>
+                <div class="how-card">
+                    <div class="how-num">02</div>
+                    <h3>Tur Rejasi</h3>
+                    <p>Har bir tafsilot sizga maxsus moslashtiriladi: mehmonxona, parvoz, transfer, ekskursiya va
+                        xizmatlar.</p>
+                </div>
+                <div class="how-card">
+                    <div class="how-num">03</div>
+                    <h3>Rohatlaning</h3>
+                    <p>24/7 shaxsiy menejeringiz sayohat davomida doim aloqada. Siz faqat dam oling, biz hamma narsani
+                        hal qilamiz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─── -->
+    <section class="section review-section" id="reviews">
+        <div class="container">
+            <div class="section-top reveal">
+                <span class="tag">Sharhlar</span>
+                <h2 class="section-title">Mijozlarimiz nima deydi</h2>
+            </div>
+            <div class="review-grid stagger-reveal" data-stagger="2">
+                <blockquote class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Maldivdagi sayohatimiz chinakam mo'jiza edi. Har kuni yangi surprise — shaxsiy chef, suv usti
+                        kechki ovqat, qattiqkon yulduz tomoshasi. Umr bo'yi esda qoladi."</p>
+                    <footer>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80" alt="Alisher">
+                        <div><strong>Alisher Karimov</strong><span>Tadbirkor, Toshkent</span></div>
+                    </footer>
+                </blockquote>
+                <blockquote class="review-card featured">
+                    <div class="stars">★★★★★</div>
+                    <p>"Biz 4 nafar bola bilan Antaliyaga bordik. Hamma narsa oldidan tayyor edi — transfer, mehmonxona,
+                        bolalar animatsiyasi. Biror muammo chiqmadi. TERRA — bu boshqa daraja."</p>
+                    <footer>
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&q=80" alt="Zulfiya">
+                        <div><strong>Zulfiya Rahimova</strong><span>Shifokor, Samarqand</span></div>
+                    </footer>
+                </blockquote>
+                <blockquote class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Dubay sayohatini bir hafta oldin buyurtma qildim. Hamma narsa — viza, parvoz, mehmonxona —
+                        barchasini TERRA hal qildi. Professional ish!"</p>
+                    <footer>
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&q=80" alt="Bobur">
+                        <div><strong>Bobur Yusupov</strong><span>IT Mutaxassis</span></div>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── BIG CTA ─── -->
+    <section class="cta-block" id="contact">
+        <div class="cta-bg"
+            style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80')">
+        </div>
+        <div class="cta-overlay"></div>
+        <div class="cta-body reveal">
+            <span class="tag">Aloqa</span>
+            <h2 class="cta-title">Sayohatingiz bu<br><em>yerdan boshlanadi.</em></h2>
+            <p>Bugun bepul maslahat oling. 30 daqiqa ichida menejeringiz siz bilan bog'lanadi.</p>
+            <form class="cta-form" id="ctaForm">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="tel" placeholder="+998 __ ___ __ __" required>
+                <select>
+                    <option value="" disabled selected>Qayerga borishni hohlaysiz?</option>
+                    <optgroup label="🌍 BAA">
+                        <option>Dubay</option>
+                    </optgroup>
+                    <optgroup label="🌊 Okeaniya">
+                        <option>Maldiv orollari</option>
+                        <option>Bali, Indoneziya</option>
+                    </optgroup>
+                    <optgroup label="🇹🇷 Turkiya">
+                        <option>Istanbul</option>
+                        <option>Antaliya</option>
+                    </optgroup>
+                    <optgroup label="🌺 Janubi-Sharqiy Osiyo">
+                        <option>Phuket, Tailand</option>
+                    </optgroup>
+                    <optgroup label="🌍 Boshqa">
+                        <option>Boshqa (maslahatlashish)</option>
+                    </optgroup>
+                </select>
+                <button type="submit" class="btn-gold" style="width:100%;">Bepul maslahat olish <i
+                        data-lucide="arrow-right"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="brand footer-brand-name">TERRA</div>
+                <p>Dunyoni luksus bilan kashf eting. 2013 yildan beri premium sayohat xizmati.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+                    <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Yo'nalishlar</h4>
+                <ul>
+                    <li><a href="#">Dubay</a></li>
+                    <li><a href="#">Maldiv orollari</a></li>
+                    <li><a href="#">Bali</a></li>
+                    <li><a href="#">Istanbul</a></li>
+                    <li><a href="#">Phuket</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Xizmatlar</h4>
+                <ul>
+                    <li><a href="#">Premium turlar</a></li>
+                    <li><a href="#">Hamyonbop turlar</a></li>
+                    <li><a href="#">Viza yordami</a></li>
+                    <li><a href="#">Yacht charter</a></li>
+                    <li><a href="#">Nikoh sayohati</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Aloqa</h4>
+                <ul class="contact-list">
+                    <li><i data-lucide="phone"></i> +998 71 200 00 00</li>
+                    <li><i data-lucide="mail"></i> hello@terra.uz</li>
+                    <li><i data-lucide="map-pin"></i> Toshkent, Amir Temur shoh ko'chasi 14</li>
+                    <li><i data-lucide="clock"></i> Du–Shan: 09:00–20:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TERRA Premium Travel. Barcha huquqlar himoyalangan.</p>
+            <div class="footer-badges">
+                <span>🔒 Xavfsiz To'lov</span>
+                <span>✈️ Lisenziyalangan</span>
+                <span>⭐ 4.9 Rating</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
